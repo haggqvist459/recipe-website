@@ -1,7 +1,8 @@
+
 const RecipeResults = () => {
   return (
-    <div>RecipeResults</div>
-  );
+    <div className="flex justify-center items-center mt-5">Under construction</div>
+  )
 }
 
 export default RecipeResults

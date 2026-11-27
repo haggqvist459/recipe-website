@@ -49,8 +49,8 @@ const NavMenu = ({ isExpanded, onClick }: Props) => {
         <div className={`flex px-5 items-center justify-start md:justify-end overflow-x-auto whitespace-nowrap space-x-4 ${isExpanded ? "translate-y-0" : "-translate-y-full"}`}>
           {menuItems}
         </div>
-        <div className="md:hidden pointer-events-none absolute top-0 bottom-0 left-0 w-10 bg-gradient-to-r from-marblewhite/90 to-transparent" />
-        <div className="md:hidden pointer-events-none absolute top-0 bottom-0 right-0 w-10 bg-gradient-to-l from-marblewhite/90 to-transparent" />
+        <div className="md:hidden pointer-events-none absolute top-0 bottom-0 left-0 w-10 bg-linear-to-r from-marblewhite/90 to-transparent" />
+        <div className="md:hidden pointer-events-none absolute top-0 bottom-0 right-0 w-10 bg-linearto-l from-marblewhite/90 to-transparent" />
       </div>
     </div>
   )

@@ -1,5 +1,5 @@
 {
-  "name": "s25-mge-organiser",
+  "name": "recipes",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -22,7 +22,8 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.21.0",
-    "@tailwindcss/vite": "^4.0.15",
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
     "@types/node": "^24.5.2",
     "@types/react": "^19.0.10",
     "@types/react-dom": "^19.0.4",
@@ -36,7 +37,6 @@
     "eslint-plugin-react-refresh": "^0.4.19",
     "globals": "^16.4.0",
     "postcss": "^8.5.3",
-    "tailwindcss": "^4.0.15",
     "typescript": "^5.9.2",
     "typescript-eslint": "^8.24.1",
     "vite": "^7.1.7",
